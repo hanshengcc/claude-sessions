@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Archived — no longer maintained.** Use [cmux](https://github.com/manaflow-ai/cmux) instead: it lists Claude Code and agy sessions in one sidebar with live status, notifications, a searchable session history, and resume, on a real Ghostty-based terminal.
+>
+> **已停用，不再维护。** 请改用 [cmux](https://github.com/manaflow-ai/cmux)：一个侧边栏统一管理 Claude Code 和 agy 会话，有实时状态、提醒、可搜索的历史会话和续接，终端基于 Ghostty。
+
 <p align="center">
   <img src="Resources/AppIcon-preview.png" width="128" alt="Claude Sessions icon">
 </p>
